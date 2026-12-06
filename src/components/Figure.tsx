@@ -119,7 +119,7 @@ export function Figure({ animation, className, mirror, paused, label }: FigurePr
   const limb = { fill: 'none', strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const }
 
   return (
-    <svg viewBox="0 0 200 180" className={className} role="img" aria-label={label ?? anim.label}>
+    <svg viewBox="0 -14 200 194" className={className} role="img" aria-label={label ?? anim.label}>
       <g transform={mirror ? 'translate(200 0) scale(-1 1)' : undefined}>
         <line x1={8} x2={192} y1={GROUND + 1.5} y2={GROUND + 1.5} stroke="var(--ground)" strokeWidth={2} strokeLinecap="round" />
         {anim.props?.map((p, i) => <PropShape key={i} prop={p} />)}
